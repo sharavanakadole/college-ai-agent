@@ -1,0 +1,8 @@
+.env
+.env.*
+venv/
+*.swp
+.env
+.env.*
+venv/
+*.swp
